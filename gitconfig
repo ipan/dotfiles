@@ -2,15 +2,6 @@
     name = Ivan Pan
     email = me@ivanpan.com
 
-[includeIf "hasconfig:remote.*.url:git@github.com:thermofisher/**"]
-    path = ~/.gitconfig-thermofisher
-
-[includeIf "hasconfig:remote.*.url:ssh://git@github.com/thermofisher/**"]
-    path = ~/.gitconfig-thermofisher
-
-[includeIf "hasconfig:remote.*.url:https://github.com/thermofisher/**"]
-    path = ~/.gitconfig-thermofisher
-
 [core]
     editor = nvim
     quotepath = false
@@ -69,3 +60,18 @@
 
 [url "ssh://git@github-thermofisher/thermofisher/"]
     insteadOf = ssh://git@github.com/thermofisher/
+
+[includeIf "hasconfig:remote.*.url:git@github.com:thermofisher/**"]
+    path = ~/.gitconfig-thermofisher
+
+[includeIf "hasconfig:remote.*.url:ssh://git@github.com/thermofisher/**"]
+    path = ~/.gitconfig-thermofisher
+
+[includeIf "hasconfig:remote.*.url:https://github.com/thermofisher/**"]
+    path = ~/.gitconfig-thermofisher
+
+[includeIf "hasconfig:remote.*.url:git@github-thermofisher:thermofisher/**"]
+    path = ~/.gitconfig-thermofisher
+
+[includeIf "hasconfig:remote.*.url:ssh://git@github-thermofisher/thermofisher/**"]
+    path = ~/.gitconfig-thermofisher
