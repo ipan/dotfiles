@@ -1,7 +1,15 @@
+<!-- CODEGRAPH_START -->
 ## CodeGraph
 
-Before exploring or changing the repository:
+In repositories indexed by CodeGraph (a `.codegraph/` directory exists at the repo root), reach for it BEFORE grep/find or reading files when you need to understand or locate code:
 
-- Verify `codegraph` is on `PATH`. If unavailable, report it; do not install packages or change MCP configuration without approval.
-- If `.codegraph/` is absent, run `codegraph init .`; otherwise run `codegraph status .`. For a stale or failed index, run `codegraph sync .`, then `codegraph index .` only if sync fails.
-- Use `codegraph_explore` before grep/find or broad reads when available; otherwise use `codegraph explore "<question>"`. Skip CodeGraph only when no `.codegraph/` directory exists.
+- **MCP tool** (when available): `codegraph_explore` answers most code questions in one call — the relevant symbols' verbatim source plus the call paths between them, including dynamic-dispatch hops grep can't follow. Name a file or symbol in the query to read its current line-numbered source. If it's listed but deferred, load it by name via tool search.
+- **Shell** (always works): `codegraph explore "<symbol names or question>"` prints the same output.
+
+If there is no `.codegraph/` directory, skip CodeGraph entirely — indexing is the user's decision.
+<!-- CODEGRAPH_END -->
+
+## Service Access
+
+- For Jira tickets and Confluence pages, prefer the Atlassian MCP server, then the Teamwork Graph (`twg`) CLI. Do not use a web browser.
+- For GitHub pull-request review workflows, GitHub Actions inspection, and `github.com` API and web access, use the `gh` CLI. Do not use a web browser.
