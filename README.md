@@ -116,6 +116,7 @@ Selected plugins include:
 - `aerial.nvim` for code symbols
 - `nvim-treesitter` for syntax parsing
 - `vim-fugitive` for Git commands
+- `Neogit` for a Git UI
 - `tokyonight.nvim` for the color scheme
 
 Useful Neovim mappings and commands:
@@ -147,6 +148,7 @@ Equivalent commands include `:Telescope find_files`, `:Telescope live_grep`,
 
 ### Git
 
+- `<Space>gg` or `:Neogit` — open the Neogit Git UI
 - `:Git` or `:G` — open Fugitive Git status
 - `:Gdiffsplit` — view a diff split
 - `:Gblame` — show Git blame
@@ -155,6 +157,17 @@ Equivalent commands include `:Telescope find_files`, `:Telescope live_grep`,
 - `:Gcommit` — create a commit
 - `:Gpush` — push commits
 - `:Gpull` — pull commits
+
+### Core mappings
+
+- `<Esc>` in terminal mode — return to Normal mode
+- `<Space>y` in Normal or Visual mode — yank to the system clipboard
+- `<F5>` — remove trailing whitespace while preserving the search register
+
+The configuration uses four-space indentation, line and relative-line numbers,
+case-smart search, split panes below and to the right, and always shows the
+sign column. Oil shows hidden files, and Telescope file search follows hidden
+files while excluding `.git`.
 
 ### Plugin management
 

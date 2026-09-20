@@ -100,6 +100,13 @@ require("lazy").setup({
       indent = { enable = true },
     },
   },
+  {
+    "NeogitOrg/neogit",
+    cmd = "Neogit",
+    keys = {
+      { "<leader>gg", "<cmd>Neogit<cr>", desc = "Show Neogit UI" },
+    },
+  },
   { "tpope/vim-fugitive", cmd = { "Git", "G" } },
 }, {
   change_detection = { notify = false },
