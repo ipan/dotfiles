@@ -61,3 +61,6 @@ fi
 [[ -r "$HOME/.aliases" ]] && source "$HOME/.aliases"
 [[ -r "$HOME/.fzf.zsh" ]] && source "$HOME/.fzf.zsh"
 [[ -r "$HOME/.docker/init-zsh.sh" ]] && source "$HOME/.docker/init-zsh.sh"
+
+# Ollama context window — allows larger context for MLX models
+export OLLAMA_MAX_CONTEXT=131072
