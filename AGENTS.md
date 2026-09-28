@@ -20,3 +20,7 @@ If there is no `.codegraph/` directory, skip CodeGraph entirely — indexing is 
 - Use `uv` for Python environments, dependencies, and scripts. Prefer `uv run` and `uv add`; do not use `pip`, `python -m venv`, or manually managed virtual environments.
 - Use `asdf` to install and select JDK, Maven, Ant, and Node.js versions. Follow the project's `.tool-versions` when present; do not substitute system-wide installations.
 - Prefer Amazon Corretto JDK distributions when selecting a Java version, unless the project requires a different vendor.
+
+## Markdown Files
+
+After creating or modifying a Markdown file, always include its absolute path in the final response so it can be opened from the terminal.

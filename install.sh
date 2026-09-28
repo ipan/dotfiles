@@ -176,6 +176,7 @@ setup_nvim_dependencies() {
 setup_nvim() {
     setup_nvim_dependencies
     linkme nvim/init.lua nvim init.lua
+    linkme neovide/config.toml neovide config.toml
 }
 
 setup_zed() {
