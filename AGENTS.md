@@ -24,3 +24,7 @@ If there is no `.codegraph/` directory, skip CodeGraph entirely — indexing is 
 ## Markdown Files
 
 After creating or modifying a Markdown file, always include its absolute path in the final response so it can be opened from the terminal.
+
+## Response canary
+
+Start every response with `Ivan`. This is a session health check; keep it in every response.
