@@ -1,6 +1,9 @@
 # ~/.zshrc — interactive Zsh configuration (macOS)
 
 # Environment and tool managers.
+# Use the standalone Bun updater when running `pi update`.
+export PI_SELF_UPDATE_COMMAND="$HOME/.local/bin/pi-bun-update {version}"
+
 # Add asdf-managed tool shims.
 if command -v asdf >/dev/null 2>&1; then
     export ASDF_DATA_DIR="${ASDF_DATA_DIR:-$HOME/.asdf}"
