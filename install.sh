@@ -508,6 +508,7 @@ setup_agent_instructions() {
     local dst backup backup_name agent_name
     local destinations=(
         "$HOME/.codex/AGENTS.md"
+        "$HOME/.pi/agent/AGENTS.md"
         "$HOME/.omp/agent/AGENTS.md"
     )
 
