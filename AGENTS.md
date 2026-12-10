@@ -20,6 +20,13 @@ If there is no `.codegraph/` directory, skip CodeGraph entirely — indexing is 
 - Use `uv` for Python environments, dependencies, and scripts. Prefer `uv run` and `uv add`; do not use `pip`, `python -m venv`, or manually managed virtual environments.
 - Use `asdf` to install and select JDK, Maven, Ant, and Node.js versions. Follow the project's `.tool-versions` when present; do not substitute system-wide installations.
 - Prefer Amazon Corretto JDK distributions when selecting a Java version, unless the project requires a different vendor.
+## Obsidian imports
+
+- Before any Obsidian import, read `Wiki/Home.md` and `Wiki/Schema.md`. Triage the source before writing it into a final vault location or indexing it.
+- Triage must identify source type, topic, relevance, useful takeaways, source-backed claims versus estimates/recommendations/inference, related notes, open questions, and disposition. Do not treat source recommendations as approved decisions.
+- After triage, preserve the original and follow the schema: cite substantive wiki claims to the source/section, keep routine wiki-maintenance writes inside `Wiki/`, and append a dated `Wiki/Log.md` entry when wiki pages change.
+- If relevance or disposition cannot be determined from the source and vault, ask before filing. An explicit import request authorizes the import, not unverified claims or overwriting existing files.
+
 
 ## Markdown Files
 
