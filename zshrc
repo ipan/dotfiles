@@ -19,6 +19,11 @@ if [ -d "$HOME/.local/bin" ]; then
     export PATH="$HOME/.local/bin:$PATH"
 fi
 
+# Add Bun-installed binaries.
+if [ -d "$HOME/.bun/bin" ]; then
+    export PATH="$HOME/.bun/bin:$PATH"
+fi
+
 # Add Docker CLI binaries.
 if [ -d "$HOME/.docker/bin" ]; then
     export PATH="$HOME/.docker/bin:$PATH"
