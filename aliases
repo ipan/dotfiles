@@ -52,6 +52,10 @@ git-set-email() {
 # python
 alias python="python3"
 
+# Use system CAs for pi and omp when Zscaler inspects TLS.
+alias pi='NODE_USE_SYSTEM_CA=1 pi'
+alias omp='NODE_USE_SYSTEM_CA=1 omp'
+
 # Use Neovim as the default editor when available.
 if command -v nvim >/dev/null 2>&1; then
   export EDITOR=nvim
